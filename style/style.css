@@ -274,6 +274,8 @@ align-items: center;
 gap: 24;
 padding: 80px 40px 80px 40px;
 margin: 0 auto;
+ background-color: #30b86436;
+ margin-bottom: 120px;
 }
 
 .Content-1 h1{
@@ -293,4 +295,14 @@ font-family: Inter;
 font-weight: 400;
 margin-top: 20px;
 text-align: center;
+}
+
+.Content-1 .btn-4{
+    margin-top: 20px;
+
+}
+
+.Content-1{
+    text-align: center;
+   
 }
