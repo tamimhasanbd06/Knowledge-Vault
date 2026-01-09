@@ -304,5 +304,51 @@ text-align: center;
 
 .Content-1{
     text-align: center;
-   
 }
+
+
+/* Footer */
+#footer-container {
+  width: 1600px;
+  height: 300px;
+  padding: 120px;
+  background-color: #001931;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: row; 
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-social h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.footer-social .icon {
+  width: 40px;
+  height: 40px;
+}
+
+.ft{
+    text-align: center;
+    border-top: 1px solid rgb(46, 31, 3);
+    margin: 50px 0;
+    color: white;
+    padding-top:30px ;
+    
+}
+
+
+
+
+
+
