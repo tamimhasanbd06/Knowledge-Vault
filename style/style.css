@@ -56,7 +56,7 @@ body {
 
 /* Banner section */
 #Banner {
-    background-image: url(/assets/hero-bg.png);
+    background-image: url("../assets/hero-bg.png");
     width: 100%;
     height: 674px;
     background-repeat: no-repeat;
@@ -132,11 +132,88 @@ body {
 
 /* Second section */
 
+
 #titel div h2,
-p {
+#titel div p {
     display: flex;
     justify-content: center;
     width: 1360px;
     margin: 0 auto;
-    font-family: "Inter", sans-serif;
 }
+
+#titel div h2 {
+    font-size: 48px;
+    margin-top: 100px;
+    margin-bottom: 36px;
+    color: #001931;
+}
+
+#titel div p {
+    color: #627382;
+    margin-bottom: 44px;
+    font-size: 16px;
+}
+
+
+
+#Container {
+    width: 1360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0 auto;
+    padding-bottom: 120px;
+}
+
+
+
+.Card {
+    width: 322px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 32px 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    gap: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.imgg {
+    width: 56px;
+    height: 56px;
+    background: #ff5a5a;
+    padding: 14px;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #001931;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #627382;
+    line-height: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
