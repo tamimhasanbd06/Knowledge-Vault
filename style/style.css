@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Inter", sans-serif;
 }
 
 body {
@@ -209,11 +210,87 @@ body {
 
 
 
+/* Section 3 */
+
+#Container-2 {
+    width: 1600px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 120px;
+    gap: 40px;
+}
 
 
+.image-Content {
+    width: 600px;
+    height: 600px;
+}
+
+.text-Content {
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 40px
+}
+
+.text-Content h3 {
+    text-align: start;
+    color: #000000a4;
+}
+
+.text-Content h1 {
+    color: var(--#001931, var(--Color, rgba(0, 25, 49, 1)));
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+}
 
 
+.text-Content p {
+    color: var(--#627382, rgba(98, 115, 130, 1));
+    font-family: Inter;
+    font-weight: 400;
+    line-height: 20px;
+
+}
 
 
+.text-Content h4 {
+    color: var(--Style, rgba(0, 25, 49, 1));
+    font-family: Inter;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+#Container-3{
+width: 1360px;
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+align-items: center;
+gap: 24;
+padding: 80px 40px 80px 40px;
+margin: 0 auto;
+}
+
+.Content-1 h1{
+color: var(--Style, rgba(0, 25, 49, 1));
+font-family: Inter;
+font-size: 40px;
+font-weight: 700;
+line-height: 48px;
+text-align: center;
+}
 
 
+.Content-1 p {
+color: var(--#627382, rgba(98, 115, 130, 1));
+
+font-family: Inter;
+font-weight: 400;
+margin-top: 20px;
+text-align: center;
+}
